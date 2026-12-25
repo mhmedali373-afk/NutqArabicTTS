@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Stylized golden-white audio waveform ring symbolizing Arabic speech -->
+    <path
+        android:fillColor="#F0B95A"
+        android:pathData="M30,48a3.2,3.2 0 0,1 6.4,0v12a3.2,3.2 0 0,1 -6.4,0z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40.8,38a3.2,3.2 0 0,1 6.4,0v32a3.2,3.2 0 0,1 -6.4,0z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M51.6,29a3.2,3.2 0 0,1 6.4,0v50a3.2,3.2 0 0,1 -6.4,0z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M62.4,40a3.2,3.2 0 0,1 6.4,0v28a3.2,3.2 0 0,1 -6.4,0z" />
+    <path
+        android:fillColor="#F0B95A"
+        android:pathData="M73.2,49a3.2,3.2 0 0,1 6.4,0v10a3.2,3.2 0 0,1 -6.4,0z" />
+</vector>

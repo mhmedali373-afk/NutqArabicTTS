@@ -1,0 +1,29 @@
+# Gradle & Android build artifacts
+*.iml
+.gradle/
+build/
+app/build/
+.cxx/
+captures/
+.externalNativeBuild/
+
+# Local machine configuration
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.ipr
+*.iws
+.navigation/
+
+# Keystores & secrets
+*.jks
+*.keystore
+
+# APK / AAB outputs (keep out of source control)
+*.apk
+*.aab
+
+# OS files
+.DS_Store
+Thumbs.db
